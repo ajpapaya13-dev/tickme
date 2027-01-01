@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>TickMe - Chore Tracker</title>
+  <title>TickMe</title>
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -13,19 +13,44 @@
     <p>Your chores, under control.</p>
   </header>
 
-  <main>
-    <h2>My Chores</h2>
+  <main id="authSection">
+    <h2>Welcome to TickMe!</h2>
+
+    <section id="loginForm">
+      <h3>Login</h3>
+      <input id="loginEmail" type="email" placeholder="Email">
+      <input id="loginPassword" type="password" placeholder="Password">
+      <button onclick="login()">Login</button>
+      <p><a href="#" onclick="showSignup(); return false;">Create an account</a></p>
+      <p><a href="#" onclick="forgotPassword(); return false;">Forgot password?</a></p>
+    </section>
+
+    <section id="signupForm" hidden>
+      <h3>Create account</h3>
+      <input id="signupEmail" type="email" placeholder="Email">
+      <input id="signupPassword" type="password" placeholder="Password">
+      <button onclick="signup()">Sign up</button>
+      <p><a href="#" onclick="showLogin(); return false;">Back to login</a></p>
+    </section>
+
+    <p id="message" role="status"></p>
+  </main>
+
+  <main id="choreSection" hidden>
+    <h2>My chores</h2>
+    <button onclick="logout()">Log out</button>
 
     <div class="add-chore">
-      <input id="choreInput" placeholder="Enter a new chore">
+      <input id="choreInput" placeholder="Enter a chore">
       <button onclick="addChore()">Add chore +</button>
     </div>
 
-    <p id="progress">0 chores completed</p>
-
+    <p id="progress"></p>
     <ul id="choreList"></ul>
   </main>
 
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
   <script src="script.js"></script>
+
 </body>
 </html>
