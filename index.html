@@ -1,1 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TickMe - Chore Tracker</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
 
+  <header>
+    <h1>✓ TickMe</h1>
+    <p>Your chores, under control.</p>
+  </header>
+
+  <main>
+    <h2>My Chores</h2>
+
+    <div class="add-chore">
+      <input id="choreInput" placeholder="Enter a new chore">
+      <button onclick="addChore()">Add chore +</button>
+    </div>
+
+    <p id="progress">0 chores completed</p>
+
+    <ul id="choreList"></ul>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
