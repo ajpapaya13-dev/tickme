@@ -2,7 +2,7 @@
 // TICKME - SUPABASE CONNECTION
 
 const SUPABASE_URL = "https://hnuuyrusqkrjedhbwdhn.supabase.co";
-const SUPABASE_KEY = "sb_publishable_R_pCNJY8FBuV7tWWviPB2A_v3kjN95v";
+const SUPABASE_KEY = "PASTE_YOUR_PUBLISHABLE_KEY_HERE";
 
 const db = window.supabase.createClient(
   SUPABASE_URL,
